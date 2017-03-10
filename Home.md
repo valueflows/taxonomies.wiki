@@ -1,2 +1,2 @@
-[[Useful taxonomies]]
-[[Tools]]
+* [[Useful taxonomies]]
+* [[Tools]]
